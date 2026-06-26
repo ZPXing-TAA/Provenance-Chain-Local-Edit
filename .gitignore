@@ -1,0 +1,41 @@
+# Generated run data — images, masks, manifests, build ledgers, QA (multi-GB)
+runs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Secrets / tokens — never commit
+*token*
+*.key
+*.pem
+.env
+.env.*
+*.db
+
+# Model checkpoints / weights
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+
+# Image / media assets (datasets live outside the repo)
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.png
+*.heic
+*.HEIC
+*.tif
+*.tiff
+*.webp

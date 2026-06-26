@@ -1,0 +1,23 @@
+[
+  {
+    "operation_registry_ref": "local_median_filter_v1",
+    "operation_type": "manual_local_retouch",
+    "software_name": "Pillow",
+    "software_version": "recorded_at_run_time",
+    "implementation_notes": "Applies PIL.ImageFilter.MedianFilter(size=9) inside the causal mask, preserving all parent pixels outside the mask via Image.composite. Hard negative: no AI involved."
+  },
+  {
+    "operation_registry_ref": "local_clone_patch_v1",
+    "operation_type": "manual_local_retouch",
+    "software_name": "Pillow",
+    "software_version": "recorded_at_run_time",
+    "implementation_notes": "Copies a texture patch from a non-overlapping region of the same parent image into the mask area, with optional ±4px translation jitter. Simulates Photoshop clone-stamp behavior. Preserves all parent pixels outside the mask via Image.composite. Hard negative: no AI involved."
+  },
+  {
+    "operation_registry_ref": "pillow_alpha_composite_v1",
+    "operation_type": "splicing_or_compositing",
+    "software_name": "Pillow",
+    "software_version": "recorded_at_run_time",
+    "implementation_notes": "Deterministic alpha compositing using Image.composite with a recorded alpha mask."
+  }
+]

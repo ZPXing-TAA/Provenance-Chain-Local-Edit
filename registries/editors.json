@@ -1,0 +1,18 @@
+[
+  {
+    "generator_editor_id": "local_gemini_25_flash_image_001",
+    "provider": "google_via_uiui_proxy",
+    "model_family": "Gemini 2.5 Flash Image",
+    "model_or_api_version": "gemini-2.5-flash-image",
+    "algorithm_family": "diffusion",
+    "role": "local_edit",
+    "access_mode": "api_proxy",
+    "proxy_base_url": "https://api.uiuihao.com/",
+    "collection_period": {
+      "start": "2026-06-25",
+      "end": null
+    },
+    "rights_review_ref": null,
+    "implementation_notes": "Mask-first composite: send full parent + prompt to Nano Banana, composite returned image back via frozen causal mask. Parent pixels outside mask are preserved byte-for-byte."
+  }
+]
